@@ -11,6 +11,7 @@ dependencies = [
     "kaleido>=1.5.2",
     "langchain>=1.5.2",
     "langchain-anthropic>=1.9.0",
+    "langchain-google-genai>=4.5.4",
     "langchain-mcp-adapters>=0.3.2",
     "langgraph>=1.2.25",
     "mcp>=1.30.0",
